@@ -1,61 +1,64 @@
-# Bullet Frenzy
+# 🎮 Bullet Frenzy
 
-Bullet Frenzy is a 3D OpenGL-based shooter game built with Python and PyOpenGL. Players move a hero character around a grid, avoid enemies, and fire bullets to stay alive as long as possible.
+**Bullet Frenzy** is a 3D shooter game built using Python and PyOpenGL.  
+Control a hero, dodge enemies, and survive as long as possible.
 
-## Key Features
+---
 
-- 3D game view rendered using PyOpenGL and GLUT
-- Player movement and aiming controls
-- Enemy movement and collision detection
-- Bullet firing and score tracking
-- Cheat mode with auto-targeting behavior
-- First-person and third-person camera modes
+## 🚀 Features
+- 3D environment using PyOpenGL + GLUT
+- Player movement and shooting
+- Enemy AI tracking
+- Bullet collision system
+- Cheat mode (auto-target)
+- First-person & third-person camera
 
-## Controls
+---
 
-### Movement
-- `W` / `w`: Move forward
-- `S` / `s`: Move backward
-- `A` / `a`: Turn left
-- `D` / `d`: Turn right
+## 🎮 Controls
 
-### Shooting
-- Left mouse click: Fire a bullet in the hero's current direction
+**Movement**
+- W / w → Forward  
+- S / s → Backward  
+- A / a → Rotate left  
+- D / d → Rotate right  
 
-### Camera
-- Right mouse click: Toggle between first-person and third-person camera modes
+**Mouse**
+- Left Click → Shoot  
+- Right Click → Toggle camera  
 
-### Cheat Mode
-- `C` / `c`: Toggle cheat mode on or off
-- `V` / `v`: Enable first-person camera mode while cheat mode is active and toggle gun lock
+**Cheat Mode**
+- C → Toggle cheat  
+- V → Lock aim (first-person)
 
-### Restart
-- `R` / `r`: Restart the game after a game over
+**Restart**
+- R → Restart game  
 
-## Gameplay
+---
 
-- The hero starts in the center of a square arena.
-- Enemies move toward the hero continuously.
-- Each enemy hit increases the score and respawns the enemy at a random location.
-- If the hero is hit too many times or bullets go out of bounds, the game ends.
+## 🕹️ Gameplay
+- Start at center of arena  
+- Enemies chase player  
+- Shooting increases score  
+- Game ends if:
+  - Life = 0  
+  - Too many missed bullets  
 
-## Installation
+---
 
-1. Create and activate a Python virtual environment.
-2. Install dependencies:
-   ```bash
-   python -m pip install numpy PyOpenGL
-   ```
-3. Run the game:
-   ```bash
-   python final.py
-   ```
+## ⚙️ Installation
 
+```bash
+python -m venv venv
+venv\Scripts\activate   # Windows
+source venv/bin/activate # Mac/Linux
+pip install numpy PyOpenGL
+Bullet_frenzy.py
+```
 ## Project Structure
 
-- `final.py` — Main Bullet Frenzy game implementation
-- `task.py` — Alternative version or related game logic
-- `23301366_Sec16_assign3.py` — Additional assignment/game file
+- Bullet_frenzy.py
+
 
 ## Notes
 
